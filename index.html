@@ -3,22 +3,38 @@
 
 
 <head>
+    <link rel="stylesheet" href="styles/style.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Furniture site</title>
 
-    <img src="assets\icons\Search.png">
-    <img src="assets\img\LOGO.png">
-    <img src="assets\icons\Shopping--cart.png">
-    <img src="assets\icons\User--avatar.png">
-
-    <hr>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap" rel="stylesheet">
 </head>
 
 
 <body>
-    <header>
-        <nav>
+    <header class="body__header">
+        <div class="body__header__search">
+            <img src="assets\icons\Search.png">
+        </div>
+
+        <div class="body__header__logo">
+            <img src="assets\img\LOGO.png">
+        </div>
+
+        <div class="body__header__cart_and_user">
+            <img src="assets\icons\Shopping--cart.png">
+            <img src="assets\icons\User--avatar.png">
+        </div>
+
+    </header>
+    
+    <hr>
+
+    <article>
+        <nav class = "body__header__nav">
             <p>Цветочные горшки</p>
             <p>Керамика</p>
             <p>Столы</p>
@@ -27,25 +43,27 @@
             <p>Посуда</p>
             <p>Ножевые изделия</p>
         </nav>
-    </header>
+    </article>
 
 
-    <article>
-        <header>
-            <h3><p>Мебельный бренд будущего с вечными дизайнами</p></h3>            
-        </header>
+    <article class="card1">
+        <div class="card1__left">
+            <header>
+                <h3>Мебельный бренд будущего с вечными дизайнами</h3>            
+            </header>
 
+            <button>
+                <p>view collection</p>
+            </button>
 
-        <button>
-            <p>view collection</p>
-        </button>
+            <footer>
+                <p>Новая эра экологически чистой мебели с&nbsp;Avelon, французским брендом роскошной розницы с&nbsp;красивыми шрифтами, стильными цветами и&nbsp;прекрасным способом цифрового отображения вещей с&nbsp;помощью современных <nobr>веб-технологий</nobr>.</p>        </footer>
+            </footer>
+        </div>
 
-        <img src="assets\img\Right Image.png">
-
-        <footer>
-            <p>Новая эра экологически чистой мебели с&nbsp;Avelon, французским брендом роскошной розницы с&nbsp;красивыми шрифтами, стильными цветами и&nbsp;прекрасным способом цифрового отображения вещей с&nbsp;помощью современных <nobr>веб-технологий</nobr>.</p>        </footer>
-        </footer>
-
+        <div class="card1__right">
+            <img src="assets\img\Right Image.png">
+        </div>
 
     </article> 
 
